@@ -119,13 +119,7 @@ body {
 }
  
 
-.task-list {
-    width: 100%;
-    list-style: none;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-}
+
  
 
 .empty-img {
@@ -134,4 +128,96 @@ body {
     opacity: 0.85;
     border-radius: 12px;
 }
+
+/* ── Task list ── */
+.task-list {
+    width: 100%;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+ 
+/* ── Individual task item ── */
+.task-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0.7rem 1rem;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    font-size: 0.95rem;
+    transition: background 0.2s;
+}
+ 
+.task-list li:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+ 
+/* ── Checkbox ── */
+.checkbox {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    accent-color: white;
+    cursor: pointer;
+}
+ 
+/* ── Task text ── */
+.task-list li span {
+    flex: 1;
+    word-break: break-word;
+    color: white;
+    font-size: 0.95rem;
+}
+ 
+/* ── Completed task ── */
+.task-list li.completed span {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+ 
+/* ── Task buttons container ── */
+.task-buttons {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-shrink: 0;
+}
+ 
+/* ── Edit & Delete buttons ── */
+.task-buttons button {
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.15s, background 0.2s;
+}
+ 
+.edit-btn {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+}
+ 
+.edit-btn:hover {
+    background: rgba(255, 255, 255, 0.35);
+    transform: scale(1.1);
+}
+ 
+.delete-btn {
+    background: rgba(255, 100, 100, 0.3);
+    color: #ff6b6b;
+}
+ 
+.delete-btn:hover {
+    background: rgba(255, 100, 100, 0.55);
+    transform: scale(1.1);
+}
+
 
