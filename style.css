@@ -129,7 +129,6 @@ body {
     border-radius: 12px;
 }
 
-/* ── Task list ── */
 .task-list {
     width: 100%;
     list-style: none;
@@ -138,7 +137,7 @@ body {
     gap: 10px;
 }
  
-/* ── Individual task item ── */
+
 .task-list li {
     display: flex;
     align-items: center;
@@ -155,7 +154,7 @@ body {
     background: rgba(255, 255, 255, 0.2);
 }
  
-/* ── Checkbox ── */
+
 .checkbox {
     width: 18px;
     height: 18px;
@@ -164,7 +163,7 @@ body {
     cursor: pointer;
 }
  
-/* ── Task text ── */
+
 .task-list li span {
     flex: 1;
     word-break: break-word;
@@ -172,13 +171,13 @@ body {
     font-size: 0.95rem;
 }
  
-/* ── Completed task ── */
+
 .task-list li.completed span {
     text-decoration: line-through;
     opacity: 0.5;
 }
  
-/* ── Task buttons container ── */
+
 .task-buttons {
     display: flex;
     align-items: center;
@@ -186,7 +185,7 @@ body {
     flex-shrink: 0;
 }
  
-/* ── Edit & Delete buttons ── */
+
 .task-buttons button {
     width: 32px;
     height: 32px;
@@ -219,5 +218,7 @@ body {
     background: rgba(255, 100, 100, 0.55);
     transform: scale(1.1);
 }
+
+
 
 
